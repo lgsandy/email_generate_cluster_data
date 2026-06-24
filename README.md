@@ -89,3 +89,4 @@ To generate email from design  token
 ------------------------------------
 node generate.js output/ProjectID_00597.designtokens.json
 node generate.js output/ModConTROEmailer.designtokens.json
+node generate.js output/ProjectID_00707.designtokens.json
