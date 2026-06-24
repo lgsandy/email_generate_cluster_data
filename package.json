@@ -1,0 +1,21 @@
+{
+  "name": "html_to_mjml_email",
+  "version": "1.0.0",
+  "description": "AI agent that extracts design tokens from pharma HTML emails",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "generate": "node generate.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Santosh Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/azure": "^3.0.77",
+    "ai": "^6.0.208",
+    "dotenv": "^17.0.0",
+    "mjml": "^4.15.3",
+    "zod": "^3.25.0"
+  }
+}
