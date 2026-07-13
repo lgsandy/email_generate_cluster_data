@@ -12,8 +12,7 @@ const COMPONENT_DATA = path.join(ROOT, "componentData.json");
 
 // Default token files (Part 1 output) to drive generation when none is passed.
 const DEFAULT_TOKEN_FILES = [
-  "ProjectID_00597.designtokens.json",
-  "ProjectID_00618.designtokens.json",
+  "ModConTROEmailer.designtokens.json",
   "ProjectID_00707.designtokens.json",
 ].map((f) => path.join(TOKENS_DIR, f));
 
